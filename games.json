@@ -178,6 +178,16 @@
     "app_store_url": "",
     "rating": 4.0,
     "is_active": true
+  },
+  {
+    "id": "tic_tac_toe",
+    "name": "Tic Tac Toe: XO Duo & Solo",
+    "description": "Play Tic Tac Toe solo vs smart AI or 2-player Pass & Play and Bluetooth matches!",
+    "icon_url": "https://raw.githubusercontent.com/DipakSkywave/skywave-games-hub/main/icons/tic_tac_toe.png",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.mayank.tictactoe.duosolo",
+    "app_store_url": "",
+    "rating": 4.5,
+    "is_active": true
   }
 ]
 
