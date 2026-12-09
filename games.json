@@ -188,6 +188,26 @@
     "app_store_url": "",
     "rating": 4.5,
     "is_active": true
+  },
+  {
+    "id": "sorty_bus",
+    "name": "SortyBus: Color Jam 3D",
+    "description": "Ready to clear the ultimate 3D traffic jam? Welcome to SortyBus: Color Jam 3D — a vibrant, satisfying color-matching bus puzzle game where every tap counts!",
+    "icon_url": "https://raw.githubusercontent.com/DipakSkywave/skywave-games-hub/main/icons/sorty_bus.png",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.skywave.sortybus",
+    "app_store_url": "",
+    "rating": 4.5,
+    "is_active": true
+  },
+  {
+    "id": "curb_cub",
+    "name": "CurbCub – Parking Puzzles",
+    "description": "Master 100 3D parking puzzles! Drive cars, heavy trucks & agile motorcycles.",
+    "icon_url": "https://raw.githubusercontent.com/DipakSkywave/skywave-games-hub/main/icons/curb_cub.png",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.curbcub.parkingpuzzles",
+    "app_store_url": "",
+    "rating": 4.5,
+    "is_active": true
   }
 ]
 
