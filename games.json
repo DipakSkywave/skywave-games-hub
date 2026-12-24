@@ -208,6 +208,16 @@
     "app_store_url": "",
     "rating": 4.5,
     "is_active": true
+  },
+  {
+    "id": "sky_buildworks_3d",
+    "name": "Sky BuildWorks 3D",
+    "description": "Sky BuildWorks 3D is a realistic open-world construction and heavy machinery simulator.",
+    "icon_url": "https://raw.githubusercontent.com/DipakSkywave/skywave-games-hub/main/icons/buildworks.png",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.skybuildworks.sim3d",
+    "app_store_url": "",
+    "rating": 5.0,
+    "is_active": true
   }
 ]
 
